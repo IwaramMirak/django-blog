@@ -1,0 +1,120 @@
+.reset-body{
+    background-color:whitesmoke;
+    margin-top:5%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:rgb(79, 79, 79);
+}
+.reset-base{
+    width:60%;
+    background-color:white;
+    border-radius:10px;
+    display:flex;
+    flex-direction:center;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 4px 12px rgba(0, 0, 0, 0.5);
+}
+.reset-base:hover{
+    width:60%;
+    box-shadow:none;
+    border:5px solid #1ecbe1;
+    transition:0.2s ease;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    margin-top:40px;
+    margin-bottom:40px;
+    gap:10px;
+}
+.reset-email-field{
+    border-radius:0;
+    border:2 px solid rgb(79, 79, 79);
+    
+}
+.reset-email-field:focus{
+    border:3px solid #1ecbe1;
+    outline:none;
+}
+label{
+    font-size:20px;
+}
+.reset-btn{
+    background-color:white;
+    color:#1ecbe1;
+    font-size:20px;
+    border:2px solid #1ecbe1;
+    height:40px;
+}
+.reset-btn:hover{
+    background-color:#1ecbe1;
+    color:white;
+    font-size:24px;
+    transition:0.2s ease;
+}
+.error-text-small{
+    color:red;
+    font-size:12px;
+    margin-top:0;
+    margin-bottom:0;
+}
+.new-password-field{
+    border-radius:0;
+    border:2 px solid rgb(79, 79, 79);
+    
+}
+.new-password-field:focus{
+    border:3px solid #1ecbe1;
+    outline:none;
+}
+.new-password-btn{    
+    background-color:white;
+    color:#1ecbe1;
+    font-size:20px;
+    border:2px solid #1ecbe1;
+    height:40px;
+}
+.new-password-btn:hover{
+    background-color:#1ecbe1;
+    font-size:24px;
+    color:white;
+    transition:0.2s ease;
+}
+.password-reset-complete-info{
+    color:rgb(40, 194, 40);
+}
+.password-reset-link{
+    color:#3280e6;
+    font-weight:normal;
+}
+.login-again-container{
+    margin-top:20px;
+    width:100%;
+    height:20vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.login-again-link{
+
+    width:200px;
+    height:40px;
+    color:#1ecbe1;
+    border:3px solid #1ecbe1;
+    text-align:center;
+    text-decoration:none;
+    font-size:24px;
+    padding-top:10px;
+    border-radius:10px;
+}
+.login-again-link:hover{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    background-color:#1ecbe1;
+    transition:0.2s ease;
+
+}

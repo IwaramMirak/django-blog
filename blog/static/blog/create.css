@@ -1,0 +1,131 @@
+.home-body{
+    background-color:whitesmoke;
+    margin-top:5%;
+    color:rgb(60, 60, 60);
+}
+
+.container-base{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+}
+.container-post{
+    height:40%;
+    width:80%;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    background-color:white;
+    margin-top:40px;
+    margin-bottom:40px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+.container-content{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    margin-left:10%;
+}
+.page-title{
+    font-size:40px;
+    font-weight:bold;
+    color:#1ecbe1;
+}
+.content-text{
+    max-width:600px;
+}
+.title-text{
+    color:rgb(60, 60, 60);
+    size:30px;
+    
+}
+.author-text{
+    color:#1ecbe1;
+    font-style:italic;
+    font-size:30px;
+}
+.date-text{
+    font-weight:bold;
+}
+.profile-image-home{
+    margin-left:10%;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+.title-link-text{
+    text-decoration:none;
+    color:rgb(60, 60, 60);
+}
+.title-link-text:hover{
+    color:#62ebad;
+    font-weight:lighter;
+    transition:0.2s ease;
+
+}
+.page-title:hover{
+    font-size:45px;
+    transition:0.2s ease;
+}
+.container-post:hover{
+    border:5px solid #1ecbe1;
+    transition:0.2s ease;
+}
+form{
+    display:flex;
+    flex-direction:column;
+}
+#id_title{
+    border-radius:0;
+    width:300px;
+    height:20px;
+    width:100%;
+    border:2px solid rgb(143, 143, 143);
+}
+#id_content{
+    display:relative;
+    width:100%;
+    height:20%;
+    border:2px solid rgb(143, 143, 143);
+}
+label{
+    font-size:20px;    
+}
+.create-post-btn{
+    margin-top:10%;
+    border:none;
+    background-color:#62ebad;
+    color:white;
+    border-radius:5px;
+    width:50%;
+    height:40px;
+    margin-bottom:0;
+    font-size:20px;
+}
+.create-post-btn:hover{
+    background-color:white;
+    border:2px solid #62ebad;
+    border-radius:3px;
+    color:#62ebad;
+    transition:0.2s ease;
+    font-weight:bold;
+    font-size:24px;
+}
+#id_content:focus{
+    outline:3px solid #1ecbe1;
+    border:none;
+
+}
+#id_title:focus{
+    outline:3px solid #1ecbe1;
+    border:none;
+}
+#id_title:focus{
+    border:focus;
+    
+}

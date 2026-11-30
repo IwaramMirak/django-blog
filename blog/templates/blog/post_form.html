@@ -1,0 +1,30 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block content %}
+<head>
+<link rel="stylesheet" href="{% static 'blog/create.css' %}">
+</head>
+<body class="home-body">
+<div class="container-base">
+    <h1 class="page-title">Create Post</h1>
+    <div class="container-post">
+        <div class="profile-pic-container">
+    <img class="profile-image-home" src="{{request.user.profile.image.url}}">
+    </div>
+    <div class="container-content">
+        <form method="post">
+            {% csrf_token %}
+        <h2 class="author-text">{{request.user}}</h2>
+        <label for="id_title">Title</label>
+        {{form.title}}
+        <label for="id_content">Content</label>
+        {{form.content}}
+        <div class="submit-btn-container">
+        <button class="create-post-btn" type="submit">Create Post</button>
+    </div>
+    </form>    
+    </div>
+    </div>
+</div>
+</body>
+{% endblock content %}

@@ -1,0 +1,30 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block content %}
+<head>
+<link rel="stylesheet" href="{% static 'blog/delete.css' %}">
+</head>
+<body class="home-body">
+<div class="container-base">
+    <h2 class="confirm-text">Are you sure you want to delete the post?</h2>
+    <div class="container-post">
+        <div class="profile-pic-container">
+    <img class="profile-image-home" src="{{post.author.profile.image.url}}">
+    </div>
+    <div class="container-content">
+    <h1 class="title-text">{{post.title}}</h1>
+    <p class="author-text">{{post.author}}</p>
+    <p class="date-text">{{post.date_posted}} </p>
+    <p class="content-text">{{post.content}}</p>
+    </div>
+    </div>
+    <div class="container-options">
+        <form method="post">
+            {% csrf_token %}
+        <button class="delete-btn" type="submit">Delete</button>
+        </form>
+        <a class="cancel-btn" href="{% url 'post-detail' post.id %}">Cancel</a>
+    </div>
+</div>
+</body>
+{% endblock content %}

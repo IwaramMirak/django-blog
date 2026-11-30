@@ -1,0 +1,35 @@
+.logout-page{
+    width:100vw;
+    height:100vh;
+    background-color:#1ecbe1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+}
+.logout-container{
+    display:flex;
+    flex-direction:column;
+    justify-content:centter;
+    align-items:center;
+    text-align:center;
+    width:50%;
+    height:50%;
+    background-color:white;
+    border-radius:10px;
+}
+.logout-text{
+    color:rgb(71, 71, 71);
+    font-size:20px;
+    margin-top:100px;
+}
+.login-again-link{
+    color:#1ecbe1;
+    font-size:20px;
+    text-decoration:none;
+}
+.login-again-link:hover{
+    font-weight:bold;
+    font-size:22px;
+    transition:0.2s ease;
+}

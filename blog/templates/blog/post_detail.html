@@ -1,0 +1,29 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block content %}
+<head>
+<link rel="stylesheet" href="{% static 'blog/detail.css' %}">
+</head>
+<body class="home-body">
+<div class="container-base">
+    <h1 class="page-title">Blog Details</h1>
+    <div class="container-post">
+        <div class="profile-pic-container">
+    <img class="profile-image-home" src="{{post.author.profile.image.url}}">
+    </div>
+    <div class="container-content">
+    <h1 class="title-text">{{object.title}}</h1>
+    <a class="author-text" href="{% url 'user-posts' object.author.username %}">{{object.author}}</a>
+    <p class="date-text">{{object.date_posted}}</p>
+    <p class="content-text">{{object.content}}</p>
+    </div>
+    </div>
+    {% if object.author == user %}
+    <div class="edit-options">
+        <a class="delete-post-link" href="{% url 'post-delete' object.id %}">Delete Post</a>
+        <a class="update-post-link" href="{% url 'post-update' object.id %}">Update Post</a>
+    </div>
+    {% endif %}
+</div>
+</body>
+{% endblock content %}

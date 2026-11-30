@@ -1,0 +1,52 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block content %}
+<head>
+<link rel="stylesheet" href="{% static 'blog/home.css' %}">
+</head>
+<body class="home-body">
+<div class="container-base">
+    <h1 class="page-title">Blog Home !</h1>
+    {% for post in posts %}
+    <div class="container-post">
+        <div class="profile-pic-container">
+    <img class="profile-image-home" src="{{post.author.profile.image.url}}">
+    </div>
+    <div class="container-content">
+    <h1 class="title-text"><a class="title-link-text" href="{% url 'post-detail' post.id %}">{{post.title}}</a></h1>
+    <a class="author-text" href="{% url 'user-posts' post.author.username %}">{{post.author}}</a>
+    <p class="date-text">{{post.date_posted}} </p>
+    <p class="content-text">{{post.content}}</p>
+    </div>
+    </div>
+    {% endfor %}
+</div>
+
+<div class="page-navigation-btn">
+{% if is_paginated %}
+
+{% if page_obj.has_previous %}
+<a class="first-page-btn page-button" href="?page=1">First</a>
+<a class="previous-page-btn page-button" href="?page={{ page_obj.previous_page_number }}">Previous</a>
+{% endif %}
+
+{% for num in page_obj.paginator.page_range %}
+
+{% if page_obj.number == num %}
+<a class="current-page-btn " href="?page={{ num }}">{{ num }}</a>
+{% elif num > page_obj.number|add:'-3' and num < page_obj.number|add:'3' %}
+<a class="near-page-btn page-button" href="?page={{ num }}">{{ num }}</a>
+{% endif %}
+
+{% endfor %}
+
+{% if page_obj.has_next %}
+<a class="next-page-btn page-button" href="?page={{ page_obj.next_page_number }}">Next</a>
+<a class="last-page-btn page-button" href="?page={{ page_obj.paginator.num_pages }}">Last</a>
+{% endif %}
+
+{% endif %}
+</div>
+
+</body>
+{% endblock content %}

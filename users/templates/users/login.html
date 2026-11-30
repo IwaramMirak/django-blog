@@ -1,0 +1,45 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block navbar %}
+{% endblock navbar %}
+{% block content %}
+<head>
+    <link rel="stylesheet" href="{% static 'blog/login.css' %}">
+</head>
+<body class="login-body">
+<div class="login-page">
+    <div class="login-container">
+        <form method="POST" novalidate>
+            {% csrf_token %}
+            <fieldset class="login-form-fields">
+            <label>Username</label>
+            {{form.username}}
+            {% if form.username.errors %}
+            {% for error in form.username.errors %}
+            <p class="errors-login">{{error}}</p>
+            {% endfor %}
+            {% endif %}
+
+
+            <label>Password</label>
+            {{form.password}}
+            {% if form.password.errors %}
+            {% for error in form.password.errors %}
+            <p class="errors-login">{{error}}</p>
+            {% endfor %}
+            {% endif %}
+            {% if form.non_field_errors %}
+            {% for error in form.non_field_errors %}
+            <p class="errors-login-fields">{{error}}</p>
+            {% endfor %}
+            {% endif %}
+            <button class="login-btn" type="submit">Log-in</button>
+            </fieldset>
+        </form>
+        <p class="signup-info">Don't have an account?</p>
+        <a class="signup-link" href="{% url 'register' %}">Sign-Up</a>
+        <a class="reset-link" href="{%url 'password_reset'%}">Forgot Password</a>
+    </div>
+</div>
+</body>
+{% endblock content %}

@@ -1,0 +1,17 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block navbar %}
+{% endblock navbar %}
+{% block content %}
+<head>
+<link rel="stylesheet" href="{% static 'blog/logout.css' %}">
+</head>
+<body>
+<div class="logout-page">
+    <div class="logout-container">
+        <h2 class="logout-text">You have been logged out!</h2>
+        <a class="login-again-link" href="{% url 'login' %}">Log-In Again</a>
+    </div>
+</div>
+</body>
+{% endblock content %}

@@ -1,0 +1,133 @@
+.home-body{
+    background-color:whitesmoke;
+    margin-top:2%;
+    color:rgb(60, 60, 60);
+}
+
+.container-base{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+}
+.container-post{
+    height:40%;
+    width:80%;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    background-color:white;
+    margin-top:0;
+    margin-bottom:5px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+.container-content{
+    display:flex;
+    flex-direction:column;
+    margin-left:10%;
+}
+.page-title{
+    font-size:40px;
+    font-weight:bold;
+    color:#1ecbe1;
+}
+.content-text{
+    max-width:600px;
+}
+.title-text{
+    color:rgb(60, 60, 60);
+    size:30px;
+    font-weight:normal;
+    
+}
+.author-text{
+    color:#1ecbe1;
+    font-style:italic;
+    font-size:30px;
+}
+.author-text:hover{
+    font-size:32px;
+    font-weight:bold;
+    transition:0.2s ease;
+
+}
+
+.date-text{
+    font-weight:bold;
+}
+.profile-image-home{
+    margin-left:10%;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+.title-link-text{
+    text-decoration:none;
+    color:rgb(60, 60, 60);
+}
+.title-link-text:hover{
+    font-weight:bold;
+    color:rgb(12, 156, 245);
+    font-size:35px;
+    transition:0.2s ease;
+
+}
+.page-title:hover{
+    font-size:45px;
+    transition:0.2s ease;
+}
+.container-post:hover{
+    border:5px solid #1ecbe1;
+    transition:0.2s ease;
+}
+.edit-options{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    gap:40px;
+    margin-top:20px;
+}
+.delete-post-link{
+    width:200px;
+    height:40px;
+    padding-top:12px;
+    color:red;
+    background-color:white;
+    font-size:20px;
+    font-weight:bold;
+    border:3px solid red;
+    border-radius:10px;
+    text-align:center;
+    text-decoration:none;
+}
+.update-post-link{
+    width:200px;
+    height:40px;
+    color:rgb(64, 147, 255);
+    background-color:white;
+    font-size:20px;
+    font-weight:bold;
+    border:3px solid rgb(64, 147, 255);
+    border-radius:10px;
+    text-align:center;
+    text-decoration:none;
+    padding-top:12px;
+
+}
+.update-post-link:hover{
+    color:white;
+    background-color:rgb(64, 147, 255);
+    font-size:24px;
+    transition:0.2s ease;
+}
+.delete-post-link:hover{
+    color:white;
+    background-color:red;
+    font-size:24px;
+    transition:0.2s ease;
+    
+}

@@ -1,0 +1,14 @@
+.about-body{
+  background-color:whitesmoke;
+  margin-top:10%;
+  margin-left:5%; 
+  margin-right:5%;
+}
+.container-about{
+  margin:auto;
+  background-color:white;
+  border-radius:10px;
+  height:80vh;
+  width:80vw;
+  text-align:center;
+}

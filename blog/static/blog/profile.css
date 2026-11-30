@@ -1,0 +1,86 @@
+.profile-body{
+    background-color:white;
+    margin-top:5%;
+    width:100%;
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.profile-container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:70%;
+    height:50%;
+    border-radius:10px;
+    border:3px solid #1ecbe1;
+    background-color:white;
+
+}
+.profile-image{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-left:20%;
+    border:3px solid white;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+.profile-info-field{
+    margin-left:10%;
+}
+.profile-name{
+    color:rgb(60, 60, 60);
+    font-size:35px;
+    font-weight:bold;
+    margin-bottom:0;    
+}
+.profile-email{
+    color:#1ecbe1;
+    font-style:italic;
+    font-size:20px;
+    margin-top:0;
+}
+.profile-update-field{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:20px 10px;
+    border-radius:5px;
+
+}
+.update-btn:hover{
+    width:100px;
+    height:40px;
+    font-weight:bold;
+    color:#1ecbe1;
+    border-radius:10px;
+    border:3px solid #1ecbe1;
+    background-color:white;
+    transition:0.2s ease;
+}
+.update-btn{
+    width:90px;
+    height:40px;
+    color:white;
+    border-radius:10px;
+    border:none;
+    background-color:#1ecbe1;
+}
+input{
+    width:200px;
+    height:20px;
+}
+.helptext{
+    display:none;
+}
+label{
+    font-size:14px;
+    color:rgb(60, 60, 60);
+
+}
+.edit-text{
+    color:#1ecbe1;
+    font-weight:bold;
+}

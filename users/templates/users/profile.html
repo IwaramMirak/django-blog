@@ -1,0 +1,30 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+{% block content %}
+<head>
+<link rel="stylesheet" href="{% static 'blog/profile.css' %}">
+</head>
+<body>
+<div class="profile-body">
+<div class="profile-container">
+    <div class="profile-img-field">
+        <img class="profile-image" src="{{user.profile.image.url}}">
+    </div>
+    <div class="profile-info-field">
+        <p class="profile-name">{{user.username}}</p>
+        <p class="profile-email">{{user.email}}</p>
+        <form method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+        <div class="profile-update-field">
+        <label class="edit-text">Edit</label>
+        {{u_form}}
+        {{p_form}}
+        <button type="submit" class="update-btn">Update Profile</button>
+        </div>
+        </form>
+    </div>
+</div>
+</div>
+
+</body>
+{% endblock content %}
