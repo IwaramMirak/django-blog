@@ -1,8 +1,8 @@
-Django Blog Application 
+# Django Blog Application 
 
 Blog application developed using Python and Django with user authentication,user profiles,post management and interactive interface
 
-Features
+## Features
 * User Authentication: login, logout and user registration.
 * Blog Management: Create, edit, delete and view blog posts
 * User Profiles: Individual user profiles with profile picutres.
@@ -10,34 +10,60 @@ Features
 * Pagination: Orgasied navigation through blog posts.
 * Password Reset: Password Recovery functionality.
 
-Technologies Used
+## Technologies Used
 * Python 
 * Django
 * HTML5 
 * CSS3
 * SQLite
 
-Project Structure
+## Project Structure
+
+```
 django-blog/
+│
 ├── blog/
 │   ├── migrations/
 │   ├── static/
+│   │   └── blog/
 │   ├── templates/
+│   │   └── blog/
+│   ├── admin.py
+│   ├── apps.py
 │   ├── models.py
-│   ├── views.py
-│   └── urls.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
 ├── users/
 │   ├── migrations/
 │   ├── templates/
-│   ├── models.py
+│   │   └── users/
+│   ├── admin.py
+│   ├── apps.py
 │   ├── forms.py
+│   ├── models.py
+│   ├── signals.py
+│   ├── tests.py
 │   └── views.py
+│
 ├── my_project/
+│   ├── __init__.py
+│   ├── asgi.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+│
 ├── media/
+│   └── default.jpg
+│
+├── .gitignore
 ├── manage.py
+├── requirements.txt
 └── README.md
+```
 
-Installation and Setup
+## Installation and Setup
 1. Clone the repository:
   git clone https://github.com/IwaramMirak/django-blog.git
 
@@ -63,5 +89,6 @@ Installation and Setup
 
 
 
-Author
+## Author
 Developed as a personal software development project.
+
